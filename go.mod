@@ -53,6 +53,6 @@ require (
 	golang.org/x/tools v0.42.0 // indirect
 )
 
-replace github.com/open-uem/ent => github.com/Devority/ent v0.0.0-20261203210341-b59c1c774eeb
+replace github.com/open-uem/ent => github.com/Devority/ent v0.0.0-20261203215218-c3268f27cb8e
 
-replace github.com/open-uem/nats => github.com/Devority/nats v0.11.1-0.20261203210132-0836a94ac374
+replace github.com/open-uem/nats => github.com/Devority/nats v0.11.1-0.20261203215423-e38e0084ccc5
